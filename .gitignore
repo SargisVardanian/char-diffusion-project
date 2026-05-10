@@ -4,3 +4,9 @@ __pycache__/
 data/
 checkpoints/
 *.pyc
+.agent/
+.idea/
+backups/
+analysis/loss_curves/
+Loss.png
+image.png
